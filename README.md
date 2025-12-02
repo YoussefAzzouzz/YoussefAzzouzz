@@ -59,21 +59,21 @@ Mon objectif : créer des systèmes performants, intelligents et réellement uti
 - Messagerie intelligente & génération de résumés  
 - Détection d’anomalies de sécurité  
 **Tech :** Spring Boot, Angular, Python, Azure OpenAI, ML, MySQL  
-🔗 https://github.com/yassinehemedi/InternifyAI
+🔗 https://github.com/YoussefAzzouzz/Internify
 
 ---
 
 ### 💳 **Bankify — Application Bancaire Web**  
 Gestion complète : agences, clients, transactions, crédits, documents sécurisés…  
 **Tech :** Angular, Symfony, PHP, MySQL, Docker  
-🔗 https://github.com/YoussefAzzouzz/Bankify/tree/merge3
+🔗 https://github.com/YoussefAzzouzz/Bankify
 
 ---
 
 ### 🖥️ **Bankify FX — Application Bancaire Desktop (JavaFX)**  
 Application financière avancée : reporting, notifications, automatisations, QR codes…  
 **Tech :** Java, JavaFX, JPA, MySQL, Apache POI, PDFBox, Twilio, JavaMail  
-🔗 https://github.com/YoussefAzzouzz/Bankifyfx/tree/Merge2
+🔗 https://github.com/YoussefAzzouzz/Bankifyfx
 
 ---
 
